@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_2
-Commit: e68cf281a91d6dde6d4e38881fa6c811c5f4873f
+Commit: 89e6290638949b3679274c0d0182410df908101c
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -9,34 +9,18 @@ Commit: e68cf281a91d6dde6d4e38881fa6c811c5f4873f
 | Example homework | Example task | Ls output test | ✅ |
 |  | Copy of the example (fill me) | Ls output test | ✅ |
 | Homework 2 | Fortune teller | Build binary | ✅ |
-|  |  | Fortune telling checks out for you in spring | ✅ |
-|  |  | Fortune telling checks out for me in autumn | ❌ |
+|  |  | Fortune telling checks out for you in spring | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for me in autumn</b></summary>
+<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for you in spring</b></summary>
 
 
-**`Status code`** 13
+**`Status code`** 139
 
-**`Input`**
-```
-echo I autumn fearless clever | ./fortune_teller
-```
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -6,4 +6,4 @@
-
- Please enter another adjective:
- 
- Here is your description:
--I, the fearless coding beast that eats UB for breakfast
-+I, the clever coding beast that finds errors quicker than the compiler
+**`stderr`**
+```css
+Segmentation fault (core dumped)
 
 ```
 
@@ -48,9 +32,6 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-
-Here is your description:
-I, the fearless coding beast that eats UB for breakfast
 
 ```
 
