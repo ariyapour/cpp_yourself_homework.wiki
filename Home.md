@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_2
-Commit: afbea34608b9174340f0e7ba4ce18cf62c5bbcc3
+Commit: b04a5b57cff5a2056d9abd49c8dcd848a81b3ce7
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -29,12 +29,8 @@ echo You spring fearless clever | ./fortune_teller
 
 +++ Expected output
 
-@@ -1,7 +1,9 @@
+@@ -4,4 +4,6 @@
 
- Welcome to the fortune teller program!
- Please enter your name:
--Please enter the time of year when you were born: 
-+Please enter the time of year when you were born:
  (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
  Please enter another adjective:
@@ -48,7 +44,7 @@ echo You spring fearless clever | ./fortune_teller
 ```
 Welcome to the fortune teller program!
 Please enter your name:
-Please enter the time of year when you were born: 
+Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
