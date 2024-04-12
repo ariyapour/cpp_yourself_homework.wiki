@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_2
-Commit: 89e6290638949b3679274c0d0182410df908101c
+Commit: 1d5c16e3b27c1c1102ed8b77efdcaaeae652d122
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -16,11 +16,26 @@ Commit: 89e6290638949b3679274c0d0182410df908101c
 <details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for you in spring</b></summary>
 
 
-**`Status code`** 139
+**`Status code`** 13
 
-**`stderr`**
-```css
-Segmentation fault (core dumped)
+**`Input`**
+```
+echo You spring fearless clever | ./fortune_teller
+```
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -6,4 +6,4 @@
+
+ Please enter another adjective:
+ 
+ Here is your description:
+-You, the fearless STL guru that eats UB for breakfast
++You, the clever STL guru that eats UB for breakfast
 
 ```
 
@@ -32,6 +47,9 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
+
+Here is your description:
+You, the fearless STL guru that eats UB for breakfast
 
 ```
 
