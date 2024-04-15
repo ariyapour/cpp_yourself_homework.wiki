@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_4
-Commit: 229f47f05589fe7c003e3f87326fb3a29943482a
+Commit: 6d7765a1de8c5c084cd5a9073f079ec425dd37bc
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -41,19 +41,19 @@ Errors while running CTest
 ```
 Internal ctest changing into directory: /tmp/homework_checker/no_strings_attached_2d3acfbeef234c55dfa7cb7205f14738/build
 Test project /tmp/homework_checker/no_strings_attached_2d3acfbeef234c55dfa7cb7205f14738/build
-      Start  2: StringSplit.test2
       Start  1: StringSplit.test1
- 1/17 Test  #2: StringSplit.test2 ............................   Passed    0.00 sec
+      Start  2: StringSplit.test2
+ 1/17 Test  #1: StringSplit.test1 ............................   Passed    0.00 sec
       Start  8: StringTrim.test3
- 2/17 Test  #1: StringSplit.test1 ............................   Passed    0.00 sec
-      Start  4: StringSplit.test4
- 3/17 Test  #8: StringTrim.test3 .............................   Passed    0.00 sec
-      Start  6: StringTrim.test1
- 4/17 Test  #4: StringSplit.test4 ............................   Passed    0.00 sec
+ 2/17 Test  #2: StringSplit.test2 ............................   Passed    0.00 sec
       Start  7: StringTrim.test2
- 5/17 Test  #6: StringTrim.test1 .............................   Passed    0.00 sec
+ 3/17 Test  #8: StringTrim.test3 .............................   Passed    0.00 sec
+      Start  4: StringSplit.test4
+ 4/17 Test  #7: StringTrim.test2 .............................   Passed    0.00 sec
+      Start  6: StringTrim.test1
+ 5/17 Test  #4: StringSplit.test4 ............................   Passed    0.00 sec
       Start  5: StringSplit.test5
- 6/17 Test  #7: StringTrim.test2 .............................   Passed    0.00 sec
+ 6/17 Test  #6: StringTrim.test1 .............................   Passed    0.00 sec
       Start  9: StringTrim.test4
  7/17 Test  #5: StringSplit.test5 ............................   Passed    0.00 sec
       Start 10: StringTrim.test5
@@ -71,27 +71,7 @@ Test project /tmp/homework_checker/no_strings_attached_2d3acfbeef234c55dfa7cb720
       Start 15: TrimValidationTest.TrimEmpty
 14/17 Test #14: SplitValidationTest.RepeatedString ...........   Passed    0.00 sec
       Start 16: TrimValidationTest.TrimTrivial
-15/17 Test #15: TrimValidationTest.TrimEmpty .................***Failed    0.00 sec
-Running main() from /tmp/homework_checker/no_strings_attached_2d3acfbeef234c55dfa7cb7205f14738/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = TrimValidationTest.TrimEmpty
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from TrimValidationTest
-[ RUN      ] TrimValidationTest.TrimEmpty
-unknown file: Failure
-C++ exception with description "basic_string::at: __n (which is 0) >= this->size() (which is 0)" thrown in the test body.
-
-[  FAILED  ] TrimValidationTest.TrimEmpty (0 ms)
-[----------] 1 test from TrimValidationTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] TrimValidationTest.TrimEmpty
-
- 1 FAILED TEST
-
+15/17 Test #15: TrimValidationTest.TrimEmpty .................   Passed    0.00 sec
       Start 17: TrimValidationTest.TrimCorrect
 16/17 Test #16: TrimValidationTest.TrimTrivial ...............***Failed    0.00 sec
 Running main() from /tmp/homework_checker/no_strings_attached_2d3acfbeef234c55dfa7cb7205f14738/external/googletest/googletest/src/gtest_main.cc
@@ -137,12 +117,11 @@ Failed to trim string: 'hello'
 
 17/17 Test #17: TrimValidationTest.TrimCorrect ...............   Passed    0.00 sec
 
-88% tests passed, 2 tests failed out of 17
+94% tests passed, 1 tests failed out of 17
 
 Total Test time (real) =   0.02 sec
 
 The following tests FAILED:
-	 15 - TrimValidationTest.TrimEmpty (Failed)
 	 16 - TrimValidationTest.TrimTrivial (Failed)
 
 ```
