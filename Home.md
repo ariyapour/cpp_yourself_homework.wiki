@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_4
-Commit: 6d7765a1de8c5c084cd5a9073f079ec425dd37bc
+Commit: 3c3016bbcb6f5cf0e6712b1716774ee08252349d
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -41,27 +41,27 @@ Errors while running CTest
 ```
 Internal ctest changing into directory: /tmp/homework_checker/no_strings_attached_2d3acfbeef234c55dfa7cb7205f14738/build
 Test project /tmp/homework_checker/no_strings_attached_2d3acfbeef234c55dfa7cb7205f14738/build
-      Start  1: StringSplit.test1
       Start  2: StringSplit.test2
- 1/17 Test  #1: StringSplit.test1 ............................   Passed    0.00 sec
-      Start  8: StringTrim.test3
- 2/17 Test  #2: StringSplit.test2 ............................   Passed    0.00 sec
-      Start  7: StringTrim.test2
- 3/17 Test  #8: StringTrim.test3 .............................   Passed    0.00 sec
-      Start  4: StringSplit.test4
- 4/17 Test  #7: StringTrim.test2 .............................   Passed    0.00 sec
-      Start  6: StringTrim.test1
- 5/17 Test  #4: StringSplit.test4 ............................   Passed    0.00 sec
-      Start  5: StringSplit.test5
- 6/17 Test  #6: StringTrim.test1 .............................   Passed    0.00 sec
-      Start  9: StringTrim.test4
- 7/17 Test  #5: StringSplit.test5 ............................   Passed    0.00 sec
-      Start 10: StringTrim.test5
- 8/17 Test  #9: StringTrim.test4 .............................   Passed    0.00 sec
+      Start  1: StringSplit.test1
+ 1/17 Test  #2: StringSplit.test2 ............................   Passed    0.00 sec
       Start  3: StringSplit.test3
- 9/17 Test #10: StringTrim.test5 .............................   Passed    0.00 sec
+ 2/17 Test  #1: StringSplit.test1 ............................   Passed    0.00 sec
+      Start  7: StringTrim.test2
+ 3/17 Test  #3: StringSplit.test3 ............................   Passed    0.00 sec
+      Start  5: StringSplit.test5
+ 4/17 Test  #7: StringTrim.test2 .............................   Passed    0.00 sec
+      Start  4: StringSplit.test4
+ 5/17 Test  #5: StringSplit.test5 ............................   Passed    0.00 sec
+      Start  8: StringTrim.test3
+ 6/17 Test  #4: StringSplit.test4 ............................   Passed    0.00 sec
+      Start  9: StringTrim.test4
+ 7/17 Test  #8: StringTrim.test3 .............................   Passed    0.00 sec
+      Start  6: StringTrim.test1
+ 8/17 Test  #9: StringTrim.test4 .............................   Passed    0.00 sec
+      Start 10: StringTrim.test5
+ 9/17 Test  #6: StringTrim.test1 .............................   Passed    0.00 sec
       Start 11: SplitValidationTest.SplitDelimeterNotFound
-10/17 Test  #3: StringSplit.test3 ............................   Passed    0.00 sec
+10/17 Test #10: StringTrim.test5 .............................   Passed    0.00 sec
       Start 12: SplitValidationTest.SplitTwoWordsOnString
 11/17 Test #11: SplitValidationTest.SplitDelimeterNotFound ...   Passed    0.00 sec
       Start 13: SplitValidationTest.SplitMoreWords
@@ -80,14 +80,6 @@ Note: Google Test filter = TrimValidationTest.TrimTrivial
 [----------] Global test environment set-up.
 [----------] 1 test from TrimValidationTest
 [ RUN      ] TrimValidationTest.TrimTrivial
-/tmp/homework_checker/no_strings_attached_2d3acfbeef234c55dfa7cb7205f14738/validation_tests/test_string_trim.cpp:27: Failure
-Expected equality of these values:
-  trimmed_both_sides
-    Which is: "hell"
-  test_string
-    Which is: "hello"
-Failed to trim string: 'hello'
-
 /tmp/homework_checker/no_strings_attached_2d3acfbeef234c55dfa7cb7205f14738/validation_tests/test_string_trim.cpp:29: Failure
 Expected equality of these values:
   trimmed_both_sides_explicit
