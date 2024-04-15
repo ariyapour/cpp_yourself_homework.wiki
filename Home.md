@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_4
-Commit: 3e963f8e89de00baaa0c4c68bb73c04b64f865b3
+Commit: a7707f49e34a697586ac8bd753ed9bcf9a757da8
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -32,7 +32,7 @@ Commit: 3e963f8e89de00baaa0c4c68bb73c04b64f865b3
 
 **`stderr`**
 ```css
-CMake Error at CMakeLists.txt:19:
+CMake Error at CMakeLists.txt:22:
   Parse error.  Expected a newline, got identifier with text
   "add_subdirectory".
 
