@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_4
-Commit: 0ef6d6f655ceaf241938a4e2e9dbba5d230f15e3
+Commit: 3e963f8e89de00baaa0c4c68bb73c04b64f865b3
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -20,7 +20,8 @@ Commit: 0ef6d6f655ceaf241938a4e2e9dbba5d230f15e3
 |  |  | Inject and build validation tests | ❌ |
 |  | Strings processing binaries | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
-|  |  | Split string | ❌ |
+|  |  | Split string | ✅ |
+|  |  | Trim string | ✅ |
 
 # Encountered errors
 
@@ -44,44 +45,6 @@ gmake: *** [Makefile:730: cmake_check_build_system] Error 1
 ```
 -- Configuring incomplete, errors occurred!
 
-```
-
-
---------
-
-</details>
-
-
-<details><summary><b>Homework 4 | Strings processing binaries | Split string</b></summary>
-
-
-**`Status code`** 13
-
-**`Input`**
-```
-echo "hello world" | ./build/examples/split_strings
-```
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -1,3 +1,3 @@
-
- Example program that splits strings.
- Please enter a string:
--Your split string: 'hello'  'world'
-+Your split string: 'hello' 'world'
-
-```
-
-**`stdout`**
-```
-Example program that splits strings.
-Please enter a string:
-Your split string: 'hello'  'world' 
 ```
 
 
