@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_5
-Commit: fb9251e8f6f12bd1750c68af59e2aa183542dec5
+Commit: 5014d700e3657aca0ec3d2e36c28806648f82fec
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -131,7 +131,7 @@ With diff:
 
 86% tests passed, 1 tests failed out of 7
 
-Total Test time (real) =   0.02 sec
+Total Test time (real) =   0.01 sec
 
 The following tests FAILED:
 	  1 - pixelator_tests.test1 (Failed)
