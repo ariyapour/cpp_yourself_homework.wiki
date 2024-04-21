@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_5
-Commit: 386c950bb3bbb375c6e9ba72f4491ff6743e6564
+Commit: 6339754a9a96d0877149d71851f6750de0246121
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -46,51 +46,10 @@ In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74ca
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:16:27: error: ‘struct pixelator::Size’ has no member named ‘cols’; did you mean ‘col’?
    16 |   EXPECT_EQ(drawer.size().cols, 84);
       |                           ^~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:17:20: error: ‘class pixelator::Drawer’ has no member named ‘rows’; did you mean ‘int pixelator::Drawer::rows_’? (not accessible from this context)
-   17 |   EXPECT_EQ(drawer.rows(), 42);
-      |                    ^~~~
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:1:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/drawer.hpp:9:7: note: declared private here
-    9 |   int rows_{};
-      |       ^~~~~
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h:71,
-                 from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:3:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:18:20: error: ‘class pixelator::Drawer’ has no member named ‘cols’; did you mean ‘int pixelator::Drawer::cols_’? (not accessible from this context)
-   18 |   EXPECT_EQ(drawer.cols(), 84);
-      |                    ^~~~
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:1:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/drawer.hpp:10:7: note: declared private here
-   10 |   int cols_{};
-      |       ^~~~~
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp: In member function ‘virtual void DrawerValidationTest_SetFromImage_Test::TestBody()’:
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:22:24: warning: missing initializer for member ‘pixelator::Size::channel’ [-Wmissing-field-initializers]
    22 |   Image image{Size{1, 2}};
       |                        ^
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:22:25: error: no matching function for call to ‘pixelator::Image::Image(<brace-enclosed initializer list>)’
-   22 |   Image image{Size{1, 2}};
-      |                         ^
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/drawer.hpp:4,
-                 from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:1:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note: candidate: ‘pixelator::Image::Image(int, int)’
-   21 |   Image(const int rows, const int cols);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note:   candidate expects 2 arguments, 1 provided
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&)’
-   20 |   Image(Image &other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:16: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&’
-   20 |   Image(Image &other_image);
-      |         ~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&&)’
-   18 |   Image(Image &&other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:17: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&&’
-   18 |   Image(Image &&other_image);
-      |         ~~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note: candidate: ‘constexpr pixelator::Image::Image()’
-   16 |   Image() = default;
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note:   candidate expects 0 arguments, 1 provided
 In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h:71,
                  from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:4:
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp: In member function ‘virtual void ImageValidationTest_DefaultConstructorCreatesAnEmptyImage_Test::TestBody()’:
@@ -104,30 +63,6 @@ In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74ca
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:21:32: warning: missing initializer for member ‘pixelator::Size::channel’ [-Wmissing-field-initializers]
    21 |   const Image image{Size{10, 20}};
       |                                ^
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:21:33: error: no matching function for call to ‘pixelator::Image::Image(<brace-enclosed initializer list>)’
-   21 |   const Image image{Size{10, 20}};
-      |                                 ^
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:1:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note: candidate: ‘pixelator::Image::Image(int, int)’
-   21 |   Image(const int rows, const int cols);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note:   candidate expects 2 arguments, 1 provided
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&)’
-   20 |   Image(Image &other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:16: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&’
-   20 |   Image(Image &other_image);
-      |         ~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&&)’
-   18 |   Image(Image &&other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:17: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&&’
-   18 |   Image(Image &&other_image);
-      |         ~~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note: candidate: ‘constexpr pixelator::Image::Image()’
-   16 |   Image() = default;
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note:   candidate expects 0 arguments, 1 provided
 In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h:71,
                  from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:4:
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:22:26: error: ‘struct pixelator::Size’ has no member named ‘rows’; did you mean ‘row’?
@@ -140,118 +75,23 @@ In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74ca
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:29:32: warning: missing initializer for member ‘pixelator::Size::channel’ [-Wmissing-field-initializers]
    29 |   const Image image{Size{10, 20}};
       |                                ^
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:29:33: error: no matching function for call to ‘pixelator::Image::Image(<brace-enclosed initializer list>)’
-   29 |   const Image image{Size{10, 20}};
-      |                                 ^
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:1:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note: candidate: ‘pixelator::Image::Image(int, int)’
-   21 |   Image(const int rows, const int cols);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note:   candidate expects 2 arguments, 1 provided
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&)’
-   20 |   Image(Image &other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:16: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&’
-   20 |   Image(Image &other_image);
-      |         ~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&&)’
-   18 |   Image(Image &&other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:17: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&&’
-   18 |   Image(Image &&other_image);
-      |         ~~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note: candidate: ‘constexpr pixelator::Image::Image()’
-   16 |   Image() = default;
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note:   candidate expects 0 arguments, 1 provided
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp: In member function ‘virtual void ImageTest_AtMethodSetsAndReturnsCorrectColor_Test::TestBody()’:
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:41:26: warning: missing initializer for member ‘pixelator::Size::channel’ [-Wmissing-field-initializers]
    41 |   Image image{Size{10, 20}};
       |                          ^
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:41:27: error: no matching function for call to ‘pixelator::Image::Image(<brace-enclosed initializer list>)’
-   41 |   Image image{Size{10, 20}};
-      |                           ^
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:1:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note: candidate: ‘pixelator::Image::Image(int, int)’
-   21 |   Image(const int rows, const int cols);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note:   candidate expects 2 arguments, 1 provided
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&)’
-   20 |   Image(Image &other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:16: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&’
-   20 |   Image(Image &other_image);
-      |         ~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&&)’
-   18 |   Image(Image &&other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:17: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&&’
-   18 |   Image(Image &&other_image);
-      |         ~~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note: candidate: ‘constexpr pixelator::Image::Image()’
-   16 |   Image() = default;
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note:   candidate expects 0 arguments, 1 provided
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp: In member function ‘virtual void ImageTest_CanBeConstructedByCopyingAnExistingImage_Test::TestBody()’:
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:47:26: warning: missing initializer for member ‘pixelator::Size::channel’ [-Wmissing-field-initializers]
    47 |   Image image{Size{10, 20}};
       |                          ^
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:47:27: error: no matching function for call to ‘pixelator::Image::Image(<brace-enclosed initializer list>)’
-   47 |   Image image{Size{10, 20}};
-      |                           ^
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:1:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note: candidate: ‘pixelator::Image::Image(int, int)’
-   21 |   Image(const int rows, const int cols);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note:   candidate expects 2 arguments, 1 provided
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&)’
-   20 |   Image(Image &other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:16: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&’
-   20 |   Image(Image &other_image);
-      |         ~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&&)’
-   18 |   Image(Image &&other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:17: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&&’
-   18 |   Image(Image &&other_image);
-      |         ~~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note: candidate: ‘constexpr pixelator::Image::Image()’
-   16 |   Image() = default;
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note:   candidate expects 0 arguments, 1 provided
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp: In member function ‘virtual void ImageTest_CanBeConstructedByMovingAnExistingImage_Test::TestBody()’:
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:56:26: warning: missing initializer for member ‘pixelator::Size::channel’ [-Wmissing-field-initializers]
    56 |   Image image{Size{10, 20}};
       |                          ^
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:56:27: error: no matching function for call to ‘pixelator::Image::Image(<brace-enclosed initializer list>)’
-   56 |   Image image{Size{10, 20}};
-      |                           ^
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:1:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note: candidate: ‘pixelator::Image::Image(int, int)’
-   21 |   Image(const int rows, const int cols);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:21:3: note:   candidate expects 2 arguments, 1 provided
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&)’
-   20 |   Image(Image &other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:20:16: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&’
-   20 |   Image(Image &other_image);
-      |         ~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:3: note: candidate: ‘pixelator::Image::Image(pixelator::Image&&)’
-   18 |   Image(Image &&other_image);
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:18:17: note:   no known conversion for argument 1 from ‘pixelator::Size’ to ‘pixelator::Image&&’
-   18 |   Image(Image &&other_image);
-      |         ~~~~~~~~^~~~~~~~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note: candidate: ‘constexpr pixelator::Image::Image()’
-   16 |   Image() = default;
-      |   ^~~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/pixelator/image.hpp:16:3: note:   candidate expects 0 arguments, 1 provided
 gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:76: validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o] Error 1
 gmake[2]: *** Waiting for unfinished jobs....
 gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:90: validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o] Error 1
 gmake[1]: *** [CMakeFiles/Makefile2:1504: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
 gmake: *** [Makefile:166: all] Error 2
 
 ```
@@ -271,7 +111,7 @@ gmake: *** [Makefile:166: all] Error 2
 -- │ FTXUI_CLANG_TIDY         : OFF
 -- └─────────────────────────────────────
 -- Configuring done (0.0s)
--- Generating done (0.1s)
+-- Generating done (0.0s)
 -- Build files have been written to: /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/build
 [  2%] Built target gtest
 [  9%] Built target screen
@@ -289,9 +129,8 @@ gmake: *** [Makefile:166: all] Error 2
 [ 68%] Built target stb_image_data_view_test
 [ 70%] Built target pixelate
 [ 71%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
-[ 95%] Built target component
-[ 97%] Built target drawer_test
-[ 98%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o
+[ 72%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o
+[ 96%] Built target component
 
 ```
 
