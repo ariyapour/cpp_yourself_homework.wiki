@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_5
-Commit: 4fafe6606d9311670fe069d5638768603c58086a
+Commit: 8f151d3ddd5aec2456b5f62d8553d0ccd1e4bce2
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -51,22 +51,20 @@ Test project /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/bu
  1/18 Test  #6: stb_image_data_view_tests.test1 ..................................   Passed    0.00 sec
       Start  2: drawer_tests.test2
  2/18 Test  #7: stb_image_data_view_tests.test2 ..................................   Passed    0.00 sec
-      Start  1: pixelator_tests.test1
- 3/18 Test  #2: drawer_tests.test2 ...............................................   Passed    0.00 sec
-      Start  4: image_tests.test2
- 4/18 Test  #1: pixelator_tests.test1 ............................................   Passed    0.00 sec
       Start  5: image_tests.test3
- 5/18 Test  #4: image_tests.test2 ................................................   Passed    0.00 sec
+ 3/18 Test  #2: drawer_tests.test2 ...............................................   Passed    0.00 sec
+      Start  1: pixelator_tests.test1
+ 4/18 Test  #5: image_tests.test3 ................................................   Passed    0.00 sec
+      Start  4: image_tests.test2
+ 5/18 Test  #1: pixelator_tests.test1 ............................................   Passed    0.00 sec
       Start  3: image_tests.test1
- 6/18 Test  #5: image_tests.test3 ................................................   Passed    0.00 sec
+ 6/18 Test  #4: image_tests.test2 ................................................   Passed    0.00 sec
       Start  8: DrawerValidationTest.InitializeWithFixedSize
  7/18 Test  #3: image_tests.test1 ................................................   Passed    0.00 sec
       Start  9: DrawerValidationTest.SetFromImage
  8/18 Test  #8: DrawerValidationTest.InitializeWithFixedSize .....................   Passed    0.00 sec
       Start 10: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage
- 9/18 Test #10: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage ........   Passed    0.00 sec
-      Start 11: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize
-10/18 Test  #9: DrawerValidationTest.SetFromImage ................................***Failed    0.00 sec
+ 9/18 Test  #9: DrawerValidationTest.SetFromImage ................................***Failed    0.00 sec
 Running main() from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/src/gtest_main.cc
 Note: Google Test filter = DrawerValidationTest.SetFromImage
 [==========] Running 1 test from 1 test suite.
@@ -87,6 +85,8 @@ C++ exception with description "vector::_M_range_check: __n (which is 3) >= this
 
  1 FAILED TEST
 
+      Start 11: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize
+10/18 Test #10: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage ........   Passed    0.00 sec
       Start 12: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor
 11/18 Test #11: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize ...........   Passed    0.00 sec
       Start 13: ImageTest.AtMethodSetsAndReturnsCorrectColor
