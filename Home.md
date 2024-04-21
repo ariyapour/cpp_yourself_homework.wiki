@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_5
-Commit: e5c8fdeb01c4747338110be3dc0376db91f7f6f1
+Commit: 15e56a4033844c77827751867e2973b606a4b119
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -51,12 +51,12 @@ Test project /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/bu
  1/18 Test  #6: stb_image_data_view_tests.test1 ..................................   Passed    0.00 sec
       Start  2: drawer_tests.test2
  2/18 Test  #7: stb_image_data_view_tests.test2 ..................................   Passed    0.00 sec
-      Start  1: pixelator_tests.test1
- 3/18 Test  #2: drawer_tests.test2 ...............................................   Passed    0.00 sec
       Start  4: image_tests.test2
- 4/18 Test  #1: pixelator_tests.test1 ............................................   Passed    0.00 sec
+ 3/18 Test  #2: drawer_tests.test2 ...............................................   Passed    0.00 sec
+      Start  1: pixelator_tests.test1
+ 4/18 Test  #4: image_tests.test2 ................................................   Passed    0.00 sec
       Start  5: image_tests.test3
- 5/18 Test  #4: image_tests.test2 ................................................   Passed    0.00 sec
+ 5/18 Test  #1: pixelator_tests.test1 ............................................   Passed    0.00 sec
       Start  3: image_tests.test1
  6/18 Test  #5: image_tests.test3 ................................................   Passed    0.00 sec
       Start  8: DrawerValidationTest.InitializeWithFixedSize
@@ -71,14 +71,24 @@ Note: Google Test filter = DrawerValidationTest.SetFromImage
 [----------] Global test environment set-up.
 [----------] 1 test from DrawerValidationTest
 [ RUN      ] DrawerValidationTest.SetFromImage
-unknown file: Failure
-C++ exception with description "vector::_M_range_check: __n (which is 3) >= this->size() (which is 2)" thrown in the test body.
+/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:27: Failure
+Expected equality of these values:
+  drawer.ToString()
+    Which is: "\x1B[39m\x1B[40m \x1B[39m\x1B[49m\r\n "
+  std::string{"\x1B[39m\x1B[40m \x1B[39m\x1B[49m"}
+    Which is: "\x1B[39m\x1B[40m \x1B[39m\x1B[49m"
+With diff:
+@@ -1,2 +1,1 @@
+-\x1B[39m\x1B[40m \x1B[39m\x1B[49m\r
+- 
++\x1B[39m\x1B[40m \x1B[39m\x1B[49m
 
-[  FAILED  ] DrawerValidationTest.SetFromImage (1 ms)
-[----------] 1 test from DrawerValidationTest (1 ms total)
+
+[  FAILED  ] DrawerValidationTest.SetFromImage (0 ms)
+[----------] 1 test from DrawerValidationTest (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (1 ms total)
+[==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 0 tests.
 [  FAILED  ] 1 test, listed below:
 [  FAILED  ] DrawerValidationTest.SetFromImage
@@ -90,27 +100,7 @@ C++ exception with description "vector::_M_range_check: __n (which is 3) >= this
       Start 12: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor
 11/18 Test #11: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize ...........   Passed    0.00 sec
       Start 13: ImageTest.AtMethodSetsAndReturnsCorrectColor
-12/18 Test #12: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor ...***Failed    0.00 sec
-Running main() from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/src/gtest_main.cc
-Note: Google Test filter = ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from ImageValidationTest
-[ RUN      ] ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor
-unknown file: Failure
-C++ exception with description "vector::_M_range_check: __n (which is 201) >= this->size() (which is 200)" thrown in the test body.
-
-[  FAILED  ] ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor (0 ms)
-[----------] 1 test from ImageValidationTest (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 0 tests.
-[  FAILED  ] 1 test, listed below:
-[  FAILED  ] ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor
-
- 1 FAILED TEST
-
+12/18 Test #12: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor ...   Passed    0.00 sec
       Start 14: ImageTest.CanBeConstructedByCopyingAnExistingImage
 13/18 Test #13: ImageTest.AtMethodSetsAndReturnsCorrectColor .....................   Passed    0.00 sec
       Start 15: ImageTest.CanBeConstructedByMovingAnExistingImage
@@ -123,13 +113,12 @@ C++ exception with description "vector::_M_range_check: __n (which is 201) >= th
 17/18 Test #17: StbImageDataViewValidationTest.MoveConstructor ...................   Passed    0.00 sec
 18/18 Test #18: StbImageDataViewValidationTest.MoveAssignmentOperator ............   Passed    0.00 sec
 
-89% tests passed, 2 tests failed out of 18
+94% tests passed, 1 tests failed out of 18
 
 Total Test time (real) =   0.03 sec
 
 The following tests FAILED:
 	  9 - DrawerValidationTest.SetFromImage (Failed)
-	 12 - ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor (Failed)
 
 ```
 
