@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_5
-Commit: 6339754a9a96d0877149d71851f6750de0246121
+Commit: bebf6c76ff06611e1659cbd3b8908bed5a10e275
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -37,40 +37,14 @@ Commit: 6339754a9a96d0877149d71851f6750de0246121
 
 **`stderr`**
 ```css
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h:71,
-                 from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:3:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp: In member function ‘virtual void DrawerValidationTest_InitializeWithFixedSize_Test::TestBody()’:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:15:27: error: ‘struct pixelator::Size’ has no member named ‘rows’; did you mean ‘row’?
-   15 |   EXPECT_EQ(drawer.size().rows, 42);
-      |                           ^~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:16:27: error: ‘struct pixelator::Size’ has no member named ‘cols’; did you mean ‘col’?
-   16 |   EXPECT_EQ(drawer.size().cols, 84);
-      |                           ^~~~
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp: In member function ‘virtual void DrawerValidationTest_SetFromImage_Test::TestBody()’:
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/drawer_test.cpp:22:24: warning: missing initializer for member ‘pixelator::Size::channel’ [-Wmissing-field-initializers]
    22 |   Image image{Size{1, 2}};
       |                        ^
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h:71,
-                 from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:4:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp: In member function ‘virtual void ImageValidationTest_DefaultConstructorCreatesAnEmptyImage_Test::TestBody()’:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:14:26: error: ‘struct pixelator::Size’ has no member named ‘cols’; did you mean ‘col’?
-   14 |   EXPECT_EQ(image.size().cols, 0);
-      |                          ^~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:15:26: error: ‘struct pixelator::Size’ has no member named ‘rows’; did you mean ‘row’?
-   15 |   EXPECT_EQ(image.size().rows, 0);
-      |                          ^~~~
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp: In member function ‘virtual void ImageValidationTest_ImageCreatedWithSizeHasCorrectSize_Test::TestBody()’:
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:21:32: warning: missing initializer for member ‘pixelator::Size::channel’ [-Wmissing-field-initializers]
    21 |   const Image image{Size{10, 20}};
       |                                ^
-In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h:71,
-                 from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:4:
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:22:26: error: ‘struct pixelator::Size’ has no member named ‘rows’; did you mean ‘row’?
-   22 |   EXPECT_EQ(image.size().rows, 10);
-      |                          ^~~~
-/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:23:26: error: ‘struct pixelator::Size’ has no member named ‘cols’; did you mean ‘col’?
-   23 |   EXPECT_EQ(image.size().cols, 20);
-      |                          ^~~~
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp: In member function ‘virtual void ImageValidationTest_ImageCreatedWithSizeHasCorrectDefaultColor_Test::TestBody()’:
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:29:32: warning: missing initializer for member ‘pixelator::Size::channel’ [-Wmissing-field-initializers]
    29 |   const Image image{Size{10, 20}};
@@ -87,11 +61,21 @@ In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74ca
 /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/image_test.cpp:56:26: warning: missing initializer for member ‘pixelator::Size::channel’ [-Wmissing-field-initializers]
    56 |   Image image{Size{10, 20}};
       |                          ^
-gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:76: validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o] Error 1
-gmake[2]: *** Waiting for unfinished jobs....
-gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:90: validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o] Error 1
+In file included from /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/stb_image_data_view_test.cpp:4:
+/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h: In instantiation of ‘testing::AssertionResult testing::internal::CmpHelperEQ(const char*, const char*, const T1&, const T2&) [with T1 = pixelator::Color; T2 = ftxui::Color]’:
+/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h:1413:23:   required from ‘static testing::AssertionResult testing::internal::EqHelper::Compare(const char*, const char*, const T1&, const T2&) [with T1 = pixelator::Color; T2 = ftxui::Color; typename std::enable_if<((! std::is_integral<_Tp>::value) || (! std::is_pointer<_Dp>::value))>::type* <anonymous> = 0]’
+/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/validation_tests/stb_image_data_view_test.cpp:21:3:   required from here
+/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h:1394:11: error: no match for ‘operator==’ (operand types are ‘const pixelator::Color’ and ‘const ftxui::Color’)
+ 1394 |   if (lhs == rhs) {
+      |       ~~~~^~~~~~
+/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h:1386:13: note: candidate: ‘bool testing::internal::operator==(testing::internal::faketype, testing::internal::faketype)’
+ 1386 | inline bool operator==(faketype, faketype) { return true; }
+      |             ^~~~~~~~
+/tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/external/googletest/googletest/include/gtest/gtest.h:1386:24: note:   no known conversion for argument 1 from ‘const pixelator::Color’ to ‘testing::internal::faketype’
+ 1386 | inline bool operator==(faketype, faketype) { return true; }
+      |                        ^~~~~~~~
+gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:104: validation_tests/CMakeFiles/validation_tests.dir/stb_image_data_view_test.cpp.o] Error 1
 gmake[1]: *** [CMakeFiles/Makefile2:1504: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
-gmake[1]: *** Waiting for unfinished jobs....
 gmake: *** [Makefile:166: all] Error 2
 
 ```
@@ -111,7 +95,7 @@ gmake: *** [Makefile:166: all] Error 2
 -- │ FTXUI_CLANG_TIDY         : OFF
 -- └─────────────────────────────────────
 -- Configuring done (0.0s)
--- Generating done (0.0s)
+-- Generating done (0.1s)
 -- Build files have been written to: /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/build
 [  2%] Built target gtest
 [  9%] Built target screen
@@ -121,16 +105,18 @@ gmake: *** [Makefile:166: all] Error 2
 [ 17%] Built target stb_image_data_view
 [ 19%] Built target use_ftxui
 [ 21%] Built target gmock_main
-[ 22%] Built target image
+[ 40%] Built target image
 [ 60%] Built target dom
 [ 62%] Built target drawer
 [ 64%] Built target pixelate_image_test
 [ 66%] Built target image_test
 [ 68%] Built target stb_image_data_view_test
-[ 70%] Built target pixelate
-[ 71%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
+[ 69%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
+[ 71%] Built target pixelate
 [ 72%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o
-[ 96%] Built target component
+[ 73%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/stb_image_data_view_test.cpp.o
+[ 97%] Built target component
+[ 99%] Built target drawer_test
 
 ```
 
