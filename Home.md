@@ -1,7 +1,7 @@
 ```
 Author: ariyapour
 Branch: homework_5
-Commit: 15e56a4033844c77827751867e2973b606a4b119
+Commit: e1aea0efef180a05131012b740b4c31131fca822
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -51,12 +51,12 @@ Test project /tmp/homework_checker/pixelator_4c030fba7f45efa0036dbf74caf355c0/bu
  1/18 Test  #6: stb_image_data_view_tests.test1 ..................................   Passed    0.00 sec
       Start  2: drawer_tests.test2
  2/18 Test  #7: stb_image_data_view_tests.test2 ..................................   Passed    0.00 sec
-      Start  4: image_tests.test2
- 3/18 Test  #2: drawer_tests.test2 ...............................................   Passed    0.00 sec
       Start  1: pixelator_tests.test1
- 4/18 Test  #4: image_tests.test2 ................................................   Passed    0.00 sec
+ 3/18 Test  #2: drawer_tests.test2 ...............................................   Passed    0.00 sec
+      Start  4: image_tests.test2
+ 4/18 Test  #1: pixelator_tests.test1 ............................................   Passed    0.00 sec
       Start  5: image_tests.test3
- 5/18 Test  #1: pixelator_tests.test1 ............................................   Passed    0.00 sec
+ 5/18 Test  #4: image_tests.test2 ................................................   Passed    0.00 sec
       Start  3: image_tests.test1
  6/18 Test  #5: image_tests.test3 ................................................   Passed    0.00 sec
       Start  8: DrawerValidationTest.InitializeWithFixedSize
